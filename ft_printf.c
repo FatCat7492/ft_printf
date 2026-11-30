@@ -3,15 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: luis <luis@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: luschuma <luschuma@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 11:43:21 by luschuma          #+#    #+#             */
-/*   Updated: 2026/11/24 14:06:30 by luis             ###   ########.fr       */
+/*   Updated: 2026/11/30 14:34:40 by luschuma         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft/libft.h"
 #include "ft_printf.h"
+
+#include <stdint.h>
 
 static int	is_in_set(char c)
 {
@@ -79,7 +81,10 @@ int	ft_printf(const char *string, ...)
 
 // int main()
 // {
-// 	ft_printf("%d", ft_printf("Salut je m'appelle %s\n", "Luis"));
-	
+// 	int test = 32423;
+// 	printf("%X\n", test);
+
+// 	ft_printf("%d\n", INT_MIN);
+
 // 	return 0;
 // }

@@ -14,9 +14,9 @@ RM = rm -f
 
 OBJS = $(SRCS:.c=.o)
 
-all: libft $(NAME)
+all: $(NAME)
 
-libft:
+$(LIBFT_DIR)/libft.a: $(LIBFT_DIR) $(OBJS)
 	$(MAKE) -C $(LIBFT_DIR)
 
 $(NAME): $(OBJS) $(LIBFT_DIR)/libft.a
@@ -36,4 +36,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all clean fclean re libft
+.PHONY: all clean fclean re
